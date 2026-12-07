@@ -2,7 +2,7 @@
 
 This folder runs DT-SegNet, the YOLOv5 detector followed by SegFormer segmentation on the detected regions, as **one `torch.nn.Module`** loaded from **one checkpoint file**. It needs no PaddlePaddle, no notebooks and no intermediate files. It also contains the training code and results of a study that trains the two stages end to end.
 
-The original implementation (notebooks, `1_Detection_Model/`, `3_Segmentation_Model/`) is unchanged next to this folder. This folder reuses the vendored YOLOv5 code and the `Dataset/`.
+This is the maintained version of DT-SegNet (v2). The original implementation (notebooks, PaddleSeg in `3_Segmentation_Model/`) is kept outside this folder as the legacy v1 and is no longer maintained. This folder reuses the vendored YOLOv5 code in `1_Detection_Model/` and the `Dataset/`.
 
 - **Same results as the paper code.** With the released weights, test F1 is 89.91 / IoU 81.84, against 90.00 / 81.94 for `Output/DT-SegNet`. 0.06–0.17 % of pixels differ, almost all on particle boundaries.
 - **One file:** `dtsegnet_e2e.pt` (about 210 MB, [release v2.0.0](https://github.com/xiazeyu/DT_SegNet/releases/tag/v2.0.0)), downloaded automatically.

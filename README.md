@@ -13,27 +13,30 @@ The performance of advanced materials for extreme environments is underpinned by
 
 ## Getting Started
 
-### Quick Start
+### Quick Start (v2, PyTorch)
 
-You can use the [Inference_Colab.ipynb](./Inference_Colab.ipynb) ([Colab link](https://colab.research.google.com/github/xiazeyu/DT_SegNet/blob/main/Inference_Colab.ipynb)) to perform online inference. Or, use following the instructions in  [Finetune_Colab.ipynb](./Finetune_Colab.ipynb) ([Colab link](https://colab.research.google.com/github/xiazeyu/DT_SegNet/blob/main/Finetune_Colab.ipynb)) to perform online finetune.
-
-### PyTorch-only version
-
-[`e2e/`](./e2e) runs DT-SegNet as a single PyTorch module, without PaddlePaddle or notebooks. It loads the released weights from one checkpoint file and reproduces `Output/DT-SegNet`. It also holds the training scripts and results of a study that trains the detector and segmenter end-to-end. The original notebooks and folders are kept as they are; their download links point at the v1.1.2 release. Start from [e2e/README.md](./e2e/README.md), which links to the [documentation](./e2e/docs) and [examples](./e2e/examples):
+DT-SegNet v2 runs the whole model as a single PyTorch module from one checkpoint file, on CUDA, Apple MPS or CPU, without PaddlePaddle or notebooks. It reproduces `Output/DT-SegNet` with the released weights and can also train the detector and segmenter end to end. Everything is in [`e2e/`](./e2e). Start from [e2e/README.md](./e2e/README.md), which links to the [documentation](./e2e/docs) and [examples](./e2e/examples):
 
 ```bash
 cd e2e && uv sync
-uv run python infer.py ../Dataset/test --out out   # downloads the checkpoint on first use
+uv run python infer.py ../Dataset/test --out out                    # downloads the checkpoint on first use
+uv run python examples/measure_folder.py my_images --out results    # area fraction and particle sizes as CSV
 ```
 
-### Hardware requirement
+### v1: notebooks (legacy)
+
+The original implementation, the notebooks with YOLOv5 and PaddleSeg described below, is kept for reference and for reproducing the paper's workflow exactly. It is no longer maintained. Its weights stay on the [v.1.1.2 release](https://github.com/xiazeyu/DT_SegNet/releases/tag/v.1.1.2), and the notebooks download them from there.
+
+You can use the [Inference_Colab.ipynb](./Inference_Colab.ipynb) ([Colab link](https://colab.research.google.com/github/xiazeyu/DT_SegNet/blob/main/Inference_Colab.ipynb)) to perform online inference. Or, use following the instructions in  [Finetune_Colab.ipynb](./Finetune_Colab.ipynb) ([Colab link](https://colab.research.google.com/github/xiazeyu/DT_SegNet/blob/main/Finetune_Colab.ipynb)) to perform online finetune.
+
+#### Hardware requirement (v1)
 
 - Operation System: Windows or Linux
 - Platform: AutoDL / Google Colab Pro
 - GPU: NVIDIA RTX A5000
 - Google Drive space: 10GB
 
-### Software requirement
+#### Software requirement (v1)
 
 - Programming language: Python (3.8 or higher)
 - Package Management: Anaconda (Miniconda recommended)
@@ -56,7 +59,7 @@ The detection dataset is separated into three sets: `test`, `train`, and `val`.
 The segmentation annotation is stored in `Dataset/segmentation_labels/`. The Regions of Interest for the segmentation network with their annotations will be generated before the segmentation stage.
 
 
-## Implementation
+## Implementation (v1 notebooks)
 
 ### 0 Prepare
 
@@ -92,7 +95,7 @@ Follow the cells in `4_Analysis.ipynb` to analyse the trained models. To compare
 
 ### Main Models
 
-Our best-trained models are stored on the [Github release page](https://github.com/xiazeyu/DT_SegNet/releases/).
+Our best-trained models are stored on the [Github release page](https://github.com/xiazeyu/DT_SegNet/releases/). Since v2.0.0 the release holds a single PyTorch checkpoint; the v1 files stay on v.1.1.2.
 
 Machine-friendly download links are also provided for automatic scripts. The notebooks use the v1 pair (YOLOv5 detector + PaddleSeg segmenter):
 

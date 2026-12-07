@@ -1,0 +1,225 @@
+{
+ "args": {
+  "fold": 4,
+  "det": "$ROOT/runs/fold4/det/weights/best.pt",
+  "mode": "pred",
+  "imagenet": "$ROOT/pretrained/mit_b1.pdparams",
+  "out": "$ROOT/runs/fold4/seg_pred",
+  "iters": 10000,
+  "bs": 8,
+  "lr": 6e-05,
+  "eval_every": 1000,
+  "jitter": 0.15,
+  "seed": 0,
+  "device": "cuda"
+ },
+ "split": {
+  "train": [
+   2,
+   3,
+   4,
+   5,
+   6,
+   8,
+   9,
+   10,
+   11,
+   13,
+   14,
+   16,
+   17,
+   18,
+   21,
+   22,
+   24
+  ],
+  "inner": [
+   12,
+   15,
+   19
+  ],
+  "test": [
+   1,
+   7,
+   20,
+   23
+  ]
+ },
+ "log": [
+  {
+   "it": 1000,
+   "loss": 0.31571248173713684,
+   "inner_f1": 0.8459967046108,
+   "inner_iou": 0.7360198328988866,
+   "inner_precision": 0.852440638495048,
+   "inner_recall": 0.8512284743613031,
+   "inner_accuracy": 0.9779790829757805,
+   "inner_area_frac_gt": 0.070796070172164,
+   "inner_area_frac_pred": 0.07299057238959282,
+   "inner_area_frac_abs_err": 0.01226818413875927
+  },
+  {
+   "it": 2000,
+   "loss": 0.2169615477323532,
+   "inner_f1": 0.8553201863488011,
+   "inner_iou": 0.7502928773028129,
+   "inner_precision": 0.8612028246530837,
+   "inner_recall": 0.8547893361587224,
+   "inner_accuracy": 0.9796819947916516,
+   "inner_area_frac_gt": 0.070796070172164,
+   "inner_area_frac_pred": 0.07176029049760985,
+   "inner_area_frac_abs_err": 0.008223244404018946
+  },
+  {
+   "it": 3000,
+   "loss": 0.19312411546707153,
+   "inner_f1": 0.8521520134156727,
+   "inner_iou": 0.7458861077650711,
+   "inner_precision": 0.8601579445752171,
+   "inner_recall": 0.8574957676311507,
+   "inner_accuracy": 0.9790999192748416,
+   "inner_area_frac_gt": 0.070796070172164,
+   "inner_area_frac_pred": 0.07196342980567835,
+   "inner_area_frac_abs_err": 0.011936167073941413
+  },
+  {
+   "it": 4000,
+   "loss": 0.12752462923526764,
+   "inner_f1": 0.8611906098984371,
+   "inner_iou": 0.7589968889778209,
+   "inner_precision": 0.8527556506912813,
+   "inner_recall": 0.875179874405228,
+   "inner_accuracy": 0.9799443854632384,
+   "inner_area_frac_gt": 0.070796070172164,
+   "inner_area_frac_pred": 0.07387761693375688,
+   "inner_area_frac_abs_err": 0.007907637484615287
+  },
+  {
+   "it": 5000,
+   "loss": 0.15269729495048523,
+   "inner_f1": 0.8436213305821814,
+   "inner_iou": 0.7354322914856416,
+   "inner_precision": 0.8753667696758276,
+   "inner_recall": 0.8273956844263782,
+   "inner_accuracy": 0.9787947716433303,
+   "inner_area_frac_gt": 0.070796070172164,
+   "inner_area_frac_pred": 0.06817054552871968,
+   "inner_area_frac_abs_err": 0.011917917516159407
+  },
+  {
+   "it": 6000,
+   "loss": 0.16469578444957733,
+   "inner_f1": 0.8532114594658667,
+   "inner_iou": 0.7473052481471659,
+   "inner_precision": 0.8461854477607327,
+   "inner_recall": 0.8701185454490133,
+   "inner_accuracy": 0.9787402891353348,
+   "inner_area_frac_gt": 0.070796070172164,
+   "inner_area_frac_pred": 0.07407349708866912,
+   "inner_area_frac_abs_err": 0.010990266055793002
+  },
+  {
+   "it": 7000,
+   "loss": 0.08504395186901093,
+   "inner_f1": 0.8431134229746201,
+   "inner_iou": 0.7338280761591042,
+   "inner_precision": 0.8715280443890464,
+   "inner_recall": 0.8307744460892358,
+   "inner_accuracy": 0.9783830639162594,
+   "inner_area_frac_gt": 0.070796070172164,
+   "inner_area_frac_pred": 0.06909363531644365,
+   "inner_area_frac_abs_err": 0.012612243408070775
+  },
+  {
+   "it": 8000,
+   "loss": 0.12098342180252075,
+   "inner_f1": 0.8514944105948036,
+   "inner_iou": 0.744973128004211,
+   "inner_precision": 0.8741675734650194,
+   "inner_recall": 0.838731326742793,
+   "inner_accuracy": 0.979429609898142,
+   "inner_area_frac_gt": 0.070796070172164,
+   "inner_area_frac_pred": 0.0693855877263475,
+   "inner_area_frac_abs_err": 0.010466922913502437
+  },
+  {
+   "it": 9000,
+   "loss": 0.0839558020234108,
+   "inner_f1": 0.847582551189944,
+   "inner_iou": 0.7396714009604851,
+   "inner_precision": 0.8776267508773569,
+   "inner_recall": 0.830410696133276,
+   "inner_accuracy": 0.979065773511813,
+   "inner_area_frac_gt": 0.070796070172164,
+   "inner_area_frac_pred": 0.06862041860217699,
+   "inner_area_frac_abs_err": 0.011655610294626194
+  },
+  {
+   "it": 10000,
+   "loss": 0.09342972934246063,
+   "inner_f1": 0.8402445862308928,
+   "inner_iou": 0.7289383577276259,
+   "inner_precision": 0.8762994905984821,
+   "inner_recall": 0.8207660627298349,
+   "inner_accuracy": 0.9781109433136108,
+   "inner_area_frac_gt": 0.070796070172164,
+   "inner_area_frac_pred": 0.06847117593050255,
+   "inner_area_frac_abs_err": 0.013422268645935993
+  }
+ ],
+ "best_inner_f1": 0.8611906098984371,
+ "test": {
+  "f1": 0.8729078994807855,
+  "iou": 0.7790084481623057,
+  "precision": 0.8903899168562229,
+  "recall": 0.8686343319531729,
+  "accuracy": 0.978899794664267,
+  "area_frac_gt": 0.07955671822118392,
+  "area_frac_pred": 0.07365474576051478,
+  "area_frac_abs_err": 0.011921850579116332
+ },
+ "test_rows": [
+  {
+   "id": 1,
+   "f1": 0.860056185620643,
+   "iou": 0.7544724351953268,
+   "precision": 0.780842622331381,
+   "recall": 0.9571560907827698,
+   "accuracy": 0.9835425690722659,
+   "area_frac_gt": 0.05283508308249517,
+   "area_frac_pred": 0.06476519100408683
+  },
+  {
+   "id": 7,
+   "f1": 0.9037827656568828,
+   "iou": 0.8244558991981672,
+   "precision": 0.9184539877300614,
+   "recall": 0.8895728852233024,
+   "accuracy": 0.9944065417280831,
+   "area_frac_gt": 0.02953112936056714,
+   "area_frac_pred": 0.028602512809714327
+  },
+  {
+   "id": 20,
+   "f1": 0.9410200608698498,
+   "iou": 0.8886099028871188,
+   "precision": 0.9405045177644221,
+   "recall": 0.9415361694812583,
+   "accuracy": 0.98820216858183,
+   "area_frac_gt": 0.09996080481863433,
+   "area_frac_pred": 0.10007045313393706
+  },
+  {
+   "id": 23,
+   "f1": 0.7867725857757667,
+   "iou": 0.6484955553686099,
+   "precision": 0.9217585395990274,
+   "recall": 0.6862721823253606,
+   "accuracy": 0.9494478992748889,
+   "area_frac_gt": 0.13589985562303902,
+   "area_frac_pred": 0.1011808260943209
+  }
+ ],
+ "minutes": 22.68891789515813,
+ "peak_mem_gb": 8.414062023162842
+}

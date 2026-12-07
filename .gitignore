@@ -27,3 +27,10 @@ Segmentation_Model_Output
 Baseline_2_Model_Output/
 Models/
 FineTuneDataset/
+
+# e2e (PyTorch DT-SegNet)
+e2e/.venv/
+e2e/work/
+e2e/out/
+e2e/measurements/
+e2e/*_overlay.png

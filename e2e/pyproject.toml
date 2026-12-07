@@ -1,0 +1,8 @@
+[project]
+name = "dtsegnet-e2e"
+version = "0.0.0"
+# vendored YOLOv5 (2022) needs numpy<2 (np.trapz) and Pillow<10 (FreeTypeFont.getsize)
+requires-python = ">=3.11,<3.12"
+dependencies = ["torch", "torchvision", "opencv-python-headless", "numpy<2", "pillow<10", "pandas", "pyyaml",
+  "tqdm", "matplotlib", "seaborn", "requests", "psutil", "setuptools<81", "scipy",
+  "tensorboard", "thop", "ipython"]

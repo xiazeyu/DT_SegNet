@@ -17,6 +17,15 @@ The performance of advanced materials for extreme environments is underpinned by
 
 You can use the [Inference_Colab.ipynb](./Inference_Colab.ipynb) ([Colab link](https://colab.research.google.com/github/xiazeyu/DT_SegNet/blob/main/Inference_Colab.ipynb)) to perform online inference. Or, use following the instructions in  [Finetune_Colab.ipynb](./Finetune_Colab.ipynb) ([Colab link](https://colab.research.google.com/github/xiazeyu/DT_SegNet/blob/main/Finetune_Colab.ipynb)) to perform online finetune.
 
+### PyTorch-only version
+
+[`e2e/`](./e2e) runs DT-SegNet as a single PyTorch module, without PaddlePaddle or notebooks. It loads the released weights from one checkpoint file and reproduces `Output/DT-SegNet`. It also holds the training scripts and results of a study that trains the detector and segmenter end-to-end. The original notebooks and folders are kept as they are; their download links point at the v1.1.2 release. Start from [e2e/README.md](./e2e/README.md), which links to the [documentation](./e2e/docs) and [examples](./e2e/examples):
+
+```bash
+cd e2e && uv sync
+uv run python infer.py ../Dataset/test --out out   # downloads the checkpoint on first use
+```
+
 ### Hardware requirement
 
 - Operation System: Windows or Linux
@@ -85,11 +94,17 @@ Follow the cells in `4_Analysis.ipynb` to analyse the trained models. To compare
 
 Our best-trained models are stored on the [Github release page](https://github.com/xiazeyu/DT_SegNet/releases/).
 
-Machine-friendly download links are also provided for automatic scripts:
+Machine-friendly download links are also provided for automatic scripts. The notebooks use the v1 pair (YOLOv5 detector + PaddleSeg segmenter):
 
 ```
-https://github.com/xiazeyu/DT_SegNet/releases/latest/download/detection.pt
-https://github.com/xiazeyu/DT_SegNet/releases/latest/download/segmentation.pdparams
+https://github.com/xiazeyu/DT_SegNet/releases/download/v.1.1.2/detection.pt
+https://github.com/xiazeyu/DT_SegNet/releases/download/v.1.1.2/segmentation.pdparams
+```
+
+The PyTorch version in [`e2e/`](./e2e) uses a single file that holds the same weights. `DTSegNet.from_pretrained()` downloads it automatically:
+
+```
+https://github.com/xiazeyu/DT_SegNet/releases/download/v2.0.0/dtsegnet_e2e.pt
 ```
 
 ### Output

@@ -1,0 +1,225 @@
+{
+ "args": {
+  "fold": 4,
+  "det": "$ROOT/runs/fold4/det/weights/best.pt",
+  "mode": "gt",
+  "imagenet": "$ROOT/pretrained/mit_b1.pdparams",
+  "out": "$ROOT/runs/fold4/seg_gt",
+  "iters": 10000,
+  "bs": 8,
+  "lr": 6e-05,
+  "eval_every": 1000,
+  "jitter": 0.15,
+  "seed": 0,
+  "device": "cuda"
+ },
+ "split": {
+  "train": [
+   2,
+   3,
+   4,
+   5,
+   6,
+   8,
+   9,
+   10,
+   11,
+   13,
+   14,
+   16,
+   17,
+   18,
+   21,
+   22,
+   24
+  ],
+  "inner": [
+   12,
+   15,
+   19
+  ],
+  "test": [
+   1,
+   7,
+   20,
+   23
+  ]
+ },
+ "log": [
+  {
+   "it": 1000,
+   "loss": 0.12807829678058624,
+   "inner_f1": 0.831320829899599,
+   "inner_iou": 0.7145517187785752,
+   "inner_precision": 0.8020834996549407,
+   "inner_recall": 0.8668096333067417,
+   "inner_accuracy": 0.9758315341898096,
+   "inner_area_frac_gt": 0.070796070172164,
+   "inner_area_frac_pred": 0.07672770985868721,
+   "inner_area_frac_abs_err": 0.008723450814144143
+  },
+  {
+   "it": 2000,
+   "loss": 0.09583839774131775,
+   "inner_f1": 0.86631391359199,
+   "inner_iou": 0.7654489094477065,
+   "inner_precision": 0.8615354505248516,
+   "inner_recall": 0.8762702687677724,
+   "inner_accuracy": 0.9808028435115966,
+   "inner_area_frac_gt": 0.070796070172164,
+   "inner_area_frac_pred": 0.07359308942563285,
+   "inner_area_frac_abs_err": 0.007893146967932778
+  },
+  {
+   "it": 3000,
+   "loss": 0.18127186596393585,
+   "inner_f1": 0.8547485548628102,
+   "inner_iou": 0.749402301411893,
+   "inner_precision": 0.8611498073228564,
+   "inner_recall": 0.8592917896213383,
+   "inner_accuracy": 0.9791617459421694,
+   "inner_area_frac_gt": 0.070796070172164,
+   "inner_area_frac_pred": 0.0724864561929562,
+   "inner_area_frac_abs_err": 0.011400079436101898
+  },
+  {
+   "it": 4000,
+   "loss": 0.12690100073814392,
+   "inner_f1": 0.8453157592996642,
+   "inner_iou": 0.73577712890721,
+   "inner_precision": 0.8993162340837723,
+   "inner_recall": 0.8053522014342205,
+   "inner_accuracy": 0.9794464572735465,
+   "inner_area_frac_gt": 0.070796070172164,
+   "inner_area_frac_pred": 0.06513846080408879,
+   "inner_area_frac_abs_err": 0.010785496658939277
+  },
+  {
+   "it": 5000,
+   "loss": 0.09660109877586365,
+   "inner_f1": 0.8398804439961824,
+   "inner_iou": 0.7275508636941875,
+   "inner_precision": 0.868724060426568,
+   "inner_recall": 0.8255606762384992,
+   "inner_accuracy": 0.9777979587351138,
+   "inner_area_frac_gt": 0.070796070172164,
+   "inner_area_frac_pred": 0.0698054123359855,
+   "inner_area_frac_abs_err": 0.013241698147070248
+  },
+  {
+   "it": 6000,
+   "loss": 0.15163180232048035,
+   "inner_f1": 0.8454978268405139,
+   "inner_iou": 0.7349824702613447,
+   "inner_precision": 0.8695931397025549,
+   "inner_recall": 0.8328177183298385,
+   "inner_accuracy": 0.9784847320729807,
+   "inner_area_frac_gt": 0.070796070172164,
+   "inner_area_frac_pred": 0.07007960837223677,
+   "inner_area_frac_abs_err": 0.01178284706344908
+  },
+  {
+   "it": 7000,
+   "loss": 0.08884446322917938,
+   "inner_f1": 0.8509936453451452,
+   "inner_iou": 0.742266014520225,
+   "inner_precision": 0.8597833341579711,
+   "inner_recall": 0.8513478464765071,
+   "inner_accuracy": 0.9785442750677328,
+   "inner_area_frac_gt": 0.070796070172164,
+   "inner_area_frac_pred": 0.0726026776798596,
+   "inner_area_frac_abs_err": 0.010834243573716658
+  },
+  {
+   "it": 8000,
+   "loss": 0.07586642354726791,
+   "inner_f1": 0.8487223827297655,
+   "inner_iou": 0.7391542655459232,
+   "inner_precision": 0.8662270106696299,
+   "inner_recall": 0.840730816993938,
+   "inner_accuracy": 0.9785941525368331,
+   "inner_area_frac_gt": 0.070796070172164,
+   "inner_area_frac_pred": 0.0710843754381688,
+   "inner_area_frac_abs_err": 0.010883551809903363
+  },
+  {
+   "it": 9000,
+   "loss": 0.0542149543762207,
+   "inner_f1": 0.843694667471934,
+   "inner_iou": 0.7316683986207014,
+   "inner_precision": 0.8560886481194769,
+   "inner_recall": 0.8431478567974723,
+   "inner_accuracy": 0.9775094735909429,
+   "inner_area_frac_gt": 0.070796070172164,
+   "inner_area_frac_pred": 0.07244099450411964,
+   "inner_area_frac_abs_err": 0.012487211189537216
+  },
+  {
+   "it": 10000,
+   "loss": 0.0578736886382103,
+   "inner_f1": 0.8462164013933847,
+   "inner_iou": 0.7355461389743856,
+   "inner_precision": 0.8633878749918115,
+   "inner_recall": 0.8396642134002693,
+   "inner_accuracy": 0.9781720746228744,
+   "inner_area_frac_gt": 0.070796070172164,
+   "inner_area_frac_pred": 0.07121355713492698,
+   "inner_area_frac_abs_err": 0.011623697061628175
+  }
+ ],
+ "best_inner_f1": 0.86631391359199,
+ "test": {
+  "f1": 0.8826783994270981,
+  "iou": 0.7926192934897398,
+  "precision": 0.8892272850806097,
+  "recall": 0.8827960408606816,
+  "accuracy": 0.9806504070910147,
+  "area_frac_gt": 0.07955671822118392,
+  "area_frac_pred": 0.07777586041548533,
+  "area_frac_abs_err": 0.007762838460166846
+ },
+ "test_rows": [
+  {
+   "id": 1,
+   "f1": 0.8688137017967847,
+   "iou": 0.7680553620361339,
+   "precision": 0.7952010001923446,
+   "recall": 0.9574455766558592,
+   "accuracy": 0.9847233438563003,
+   "area_frac_gt": 0.05283508308249517,
+   "area_frac_pred": 0.06361500624036415
+  },
+  {
+   "id": 7,
+   "f1": 0.8936931526729973,
+   "iou": 0.8078167054938593,
+   "precision": 0.9434699915469146,
+   "recall": 0.848905473819314,
+   "accuracy": 0.9940359373903278,
+   "area_frac_gt": 0.02953112936056714,
+   "area_frac_pred": 0.026571207973608478
+  },
+  {
+   "id": 20,
+   "f1": 0.9430888354511757,
+   "iou": 0.8923066262184511,
+   "precision": 0.9375687657756779,
+   "recall": 0.9486742904855068,
+   "accuracy": 0.98855484338702,
+   "area_frac_gt": 0.09996080481863433,
+   "area_frac_pred": 0.10114484296970187
+  },
+  {
+   "id": 23,
+   "f1": 0.8251179077874348,
+   "iou": 0.702298480210515,
+   "precision": 0.880669382807502,
+   "recall": 0.7761588224820464,
+   "accuracy": 0.9552875037304103,
+   "area_frac_gt": 0.13589985562303902,
+   "area_frac_pred": 0.11977238447826682
+  }
+ ],
+ "minutes": 22.62642736037572,
+ "peak_mem_gb": 8.414855480194092
+}

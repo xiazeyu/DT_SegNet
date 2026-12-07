@@ -95,7 +95,7 @@ Follow the cells in `4_Analysis.ipynb` to analyse the trained models. To compare
 
 ### Main Models
 
-Our best-trained models are stored on the [Github release page](https://github.com/xiazeyu/DT_SegNet/releases/). Since v2.0.0 the release holds a single PyTorch checkpoint; the v1 files stay on v.1.1.2.
+Our best-trained models are stored on the [Github release page](https://github.com/xiazeyu/DT_SegNet/releases/). Since v2.0.0 the main asset is a single PyTorch checkpoint (`dtsegnet_e2e.pt`). Each release also carries byte-identical copies of the v1 files, so the old `releases/latest/download/detection.pt` and `releases/latest/download/segmentation.pdparams` links keep working for older copies of the notebooks.
 
 Machine-friendly download links are also provided for automatic scripts. The notebooks use the v1 pair (YOLOv5 detector + PaddleSeg segmenter):
 
